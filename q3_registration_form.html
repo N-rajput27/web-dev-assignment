@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q3 - Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    form { max-width: 350px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select { width: 100%; padding: 6px; margin-top: 4px; box-sizing: border-box; }
+    button { margin-top: 18px; padding: 8px 20px; background: #0d47a1; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h1>Registration Form</h1>
+
+  <form action="#" method="post">
+
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="course">Select Course:</label>
+    <select id="course" name="course">
+      <option value="html">HTML &amp; CSS</option>
+      <option value="js">JavaScript</option>
+      <option value="web">Full Web Development</option>
+    </select>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+</body>
+</html>
